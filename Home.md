@@ -202,18 +202,7 @@ tres diseños están sujetos a cambios
 Cabe aclarar que estos bocetos son temporales (placeholders) hechos en su totalidad con IA,
 aptos (con algunos retoques) para el alcance mínimo, pero para el alcance deseado se intentará
 crear tanto protagonista como enemigos de forma manual.
-
-Entorno de fabrica abandonada
-{{https://imgur.com/wMT3K1r|alt}}
-
-Enemigo
-{{https://imgur.com/Rg44nni|alt}}
-Protagonista
-{{https://imgur.com/56xIoeC|alt}}
-Menu principal
-{{https://imgur.com/9h7Eh9k|alt}}
-Interfaz en partida
-{{https://imgur.com/pd4rjQQ|alt}}
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/13hzudt" data-context="false" ><a href="//imgur.com/a/13hzudt">test</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 3 APORTES
 En esta sección se enumeran las contribuciones y mejoras innovadoras que diferencian a EY-K de
 los plataformas clásicos:
