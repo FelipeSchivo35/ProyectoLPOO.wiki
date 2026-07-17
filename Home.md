@@ -202,7 +202,7 @@ tres diseños están sujetos a cambios
 Cabe aclarar que estos bocetos son temporales (placeholders) hechos en su totalidad con IA,
 aptos (con algunos retoques) para el alcance mínimo, pero para el alcance deseado se intentará
 crear tanto protagonista como enemigos de forma manual.
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/13hzudt" data-context="false"><a href="//imgur.com/a/13hzudt">test</a></blockquote <script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/13hzudt" data-context="false"><a href="//imgur.com/a/13hzudt">test</a></blockquote <script async src="//s.imgur.com/min/embed.js" charset="utf-8">
 3 APORTES
 En esta sección se enumeran las contribuciones y mejoras innovadoras que diferencian a EY-K de
 los plataformas clásicos:
