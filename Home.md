@@ -2,30 +2,40 @@ INTRODUCCIÓN
 El juego es un plataformas 2D ambientado en una fábrica automatizada
 abandonada. El jugador controla a EY-K, un pequeño robot de
 mantenimiento que debe atravesar distintos sectores de la instalación para
-llegar al núcleo central y restaurar el sistema principal. Durante el recorrido
-deberá superar obstáculos, evitar robots defectuosos y completar diversos
-desafíos. La experiencia está inspirada en juegos de plataformas clásicos
+llegar al núcleo central y restaurar el sistema principal.
+Durante el recorrido deberá superar obstáculos, evitar robots defectuosos y completar diversos
+desafíos. 
+La experiencia está inspirada en juegos de plataformas clásicos
 como Super Mario Bros. y Mega Man con la adición de una mecánica de
 batería, a medida que avanzas, se va drenando, lo que te afecta tu velocidad
 gradualmente hasta que finalmente te quedas sin carga, causando la derrota.
+
 1.1 Objetivo
 El objetivo del trabajo final es desarrollar un videojuego de plataformas 2D
 utilizando el framework LibGDX y el lenguaje de programación Java.
+
 El programa consistirá en un juego donde el jugador controlará un pequeño
 robot que deberá escapar de una fábrica abandonada superando diferentes
 niveles, evitando máquinas defectuosas y obstáculos,llegando al final de
 cada zona antes de que se acabe su batería.
+
 Además, el sistema incorporará una base de datos MariaDB para almacenar
 información de los jugadores, puntajes, progreso y estadísticas de las
 partidas, permitiendo la persistencia de datos entre distintas ejecuciones del
 juego.
+
 El desarrollo permitirá aplicar conceptos de programación orientada a
 objetos, manejo de gráficos, colisiones, eventos, persistencia de datos y
 estructuras necesarias para la creación de videojuegos.
+
 Lenguaje utilizado: Java
+
 Versión del lenguaje: Java 21.0.6
+
 Framework utilizado: LibGDX 1.13.5
+
 Base de datos: MariaDB
+
 Conector de base de datos: MariaDB Connector/J
 
 1.2 Alcance
