@@ -228,18 +228,7 @@ Boceto de la fábrica abandonada
 Nota para GitHub Wiki: las tres imágenes anteriores deben subirse al repositorio de la Wiki dentro de una carpeta images/ con esos nombres, o reemplazar las rutas por las rutas reales de los archivos. Un enlace a un álbum de Imgur (https://imgur.com/a/13hzudt) no es una URL directa de imagen y GitHub no lo renderiza mediante ![]().
 
 > 3 APORTES
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c10e78ad-7fff-2f34-9050-3988ca0b9995"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:small-caps;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -18pt;padding-left: 3.6000000000000014pt;" aria-level="1"><p dir="ltr" style="line-height:1.2;text-align: justify;border-bottom:solid #000000 0.5pt;margin-top:0pt;margin-bottom:12pt;padding:0pt 0pt 1pt 0pt;" role="presentation"></p></li></ol><div dir="ltr" style="margin-left:21.6pt;" align="left">
-asdasd | asdasd
--- | --
-  | asdas
-dasdasd |  
-  | aasd
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 > En esta sección se enumeran las contribuciones y mejoras innovadoras que diferencian a EY-K de los plataformas clásicos:
 
 * Evasión Crítica (Enemigos Indestructibles): A diferencia de Super Mario Bros., donde el jugador puede derrotar enemigos saltando sobre ellos, en EY-K los robots defectuosos son invulnerables. El aporte innovador es eliminar el combate para centrar toda la dificultad en el diseño de rutas de escape y la precisión del salto, cambiando la dinámica de vencer por la de sobrevivir.
