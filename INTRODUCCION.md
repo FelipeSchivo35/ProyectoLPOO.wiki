@@ -1,6 +1,6 @@
 # Índice
 
-[1.2 Integración de materias](#12-integración-de-materias) ................................ 3
+[1.2 Integración de materias](#12-objetivo) ................................ 3
 
 [1.2.1 Programación Orientada a Objetos](#121-programación-orientada-a-objetos) .......... 3
 
@@ -49,7 +49,7 @@
 
 * El juego es un plataformas 2D ambientado en una fábrica automatizada abandonada. El jugador controla a EY-K, un pequeño robot de mantenimiento que debe atravesar distintos sectores de la instalación para llegar al núcleo central y restaurar el sistema principal. Durante el recorrido deberá superar obstáculos, evitar robots defectuosos y completar diversos desafíos. La experiencia está inspirada en juegos de plataformas clásicos como Super Mario Bros. y Mega Man con la adición de una mecánica de batería, a medida que avanzas, se va drenando, lo que te afecta tu velocidad gradualmente hasta que finalmente te quedas sin carga, causando la derrota.
 
-> 1.1 Objetivo
+# 1.1 Objetivo
 
 * El objetivo del trabajo final es desarrollar un videojuego de plataformas 2D utilizando el framework LibGDX y el lenguaje de programación Java.
 
