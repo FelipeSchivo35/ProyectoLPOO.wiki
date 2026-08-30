@@ -1,3 +1,50 @@
+# Índice
+
+[1.2 Integración de materias](#12-integración-de-materias) ................................ 3
+
+[1.2.1 Programación Orientada a Objetos](#121-programación-orientada-a-objetos) .......... 3
+
+[Bases de datos (SQL)](#bases-de-datos-sql) ............................................... 4
+
+[Modelo Relacional y Cardinalidad](#modelo-relacional-y-cardinalidad) ..................... 4
+
+[Operaciones sobre la base de datos](#operaciones-sobre-la-base-de-datos) ................. 6
+
+[Proyecto Informático](#proyecto-informático) ............................................. 7
+
+[Análisis de Sistemas](#análisis-de-sistemas) .............................................. 8
+
+[Alcance](#alcance) ................................................................... 9
+
+[2.1 Alcance mínimo](#21-alcance-mínimo) .................................................. 9
+
+[Alcance deseable](#alcance-deseable) .................................................... 10
+
+[Descripción de la propuesta](#descripción-de-la-propuesta) .............................. 11
+
+[3.1 Mecánicas](#31-mecánicas) ........................................................... 12
+
+[3.1.1 Funcionamiento de Victoria y Derrota](#311-funcionamiento-de-victoria-y-derrota) .. 14
+
+[Controles](#controles) ................................................................ 15
+
+[Gráficos o bocetos](#gráficos-o-bocetos) ................................................ 15
+
+[Portada](#portada) .................................................................... 15
+
+[Menú principal](#menú-principal) ........................................................ 16
+
+[HUD](#hud) ............................................................................. 16
+
+[Tácticas de trabajo](#tácticas-de-trabajo) .............................................. 17
+
+[Aportes](#aportes) ..................................................................... 18
+
+[Inspiración](#inspiración) ............................................................... 19
+
+[5.1 Cuadro comparativo](#51-cuadro-comparativo) .......................................... 19
+
+[Videos de referencia](#videos-de-referencia) ............................................ 20
 > INTRODUCCIÓN
 
 * El juego es un plataformas 2D ambientado en una fábrica automatizada abandonada. El jugador controla a EY-K, un pequeño robot de mantenimiento que debe atravesar distintos sectores de la instalación para llegar al núcleo central y restaurar el sistema principal. Durante el recorrido deberá superar obstáculos, evitar robots defectuosos y completar diversos desafíos. La experiencia está inspirada en juegos de plataformas clásicos como Super Mario Bros. y Mega Man con la adición de una mecánica de batería, a medida que avanzas, se va drenando, lo que te afecta tu velocidad gradualmente hasta que finalmente te quedas sin carga, causando la derrota.
