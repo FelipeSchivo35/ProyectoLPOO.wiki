@@ -219,7 +219,7 @@ Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e i
 
 * Personajes: EY-K (protagonista) y robots enemigos (NPC) con rutinas automáticas de patrulla.
 
-# 2.3 Gráficos o bocetos ilustrativos
+## 2.3 Gráficos o bocetos ilustrativos
 
 > Se realizarán bocetos previos de:
 
