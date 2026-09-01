@@ -1,15 +1,24 @@
 # Índice
-Introducción	2
-1.1 Objetivo	2
-1.2 Alcance	3
-1.2.1 Alcance mínimo	3
-1.2.2 Alcance deseable	4
-1.3 Temas a investigar:	5
-2 Descripción de la propuesta	6
+1.1 Objetivo
+	
+1.2 Alcance	
+
+1.2.1 Alcance mínimo	
+
+1.2.2 Alcance deseable	
+
+1.3 Temas a investigar:	
+
+2 Descripción de la propuesta	
+
 2.1 Tácticas de trabajo	6
-2.2 Game Design (Diseño del juego)	7
-2.3 Gráficos o bocetos ilustrativos	9
-3 Aportes	12
+
+2.2 Game Design (Diseño del juego)
+	
+2.3 Gráficos o bocetos ilustrativos
+	
+3 Aportes	
+
 
 
 > INTRODUCCIÓN
