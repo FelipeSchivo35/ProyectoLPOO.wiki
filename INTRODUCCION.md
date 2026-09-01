@@ -1,5 +1,4 @@
 # Índice
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/wMT3K1r" data-context="false" ><a href="//imgur.com/a/wMT3K1r"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 1.1 Objetivo
 	
 1.2 Alcance	
@@ -48,7 +47,7 @@
 
 # 1.2 Alcance
 
-# 1.2.1 Alcance mínimo
+## 1.2.1 Alcance mínimo
 
 * Menú principal.
 
@@ -80,7 +79,7 @@
 
 *  Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
 
-# 1.2.2 Alcance deseable
+## 1.2.2 Alcance deseable
 
 * Tres niveles con dificultad progresiva.
 
@@ -164,7 +163,7 @@
 
 # 2 DESCRIPCIÓN DE LA PROPUESTA
 
-# 2.1 Tácticas de trabajo
+## 2.1 Tácticas de trabajo
 
 Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e iterativa. Esto permite asegurar que las mecánicas fundamentales sean estables antes de avanzar hacia la creación de contenido estético o niveles complejos. El progreso del código se gestionará mediante GitHub, permitiendo mantener un control de versiones constante y un respaldo en la nube de cada avance. Además, se utilizará GitHub Projects para el seguimiento de las siguientes etapas de desarrollo:
 
@@ -190,7 +189,7 @@ Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e i
 
 * Etapa 11: Finalización y extras: Implementación del alcance deseado, incluyendo animaciones de Pixel Art, efectos de sonido, niveles adicionales, mecánicas adicionales y el sistema de ranking global.
 
-# 2.2 Game Design (Diseño del juego)
+## 2.2 Game Design (Diseño del juego)
 
 * Concepto: El juego es un side-scroller inspirado en clásicos como Super Mario Bros. y Mega Man. La trama gira en torno a EY-K, un robot que debe restaurar el sistema de una fábrica abandonada.
 
