@@ -245,7 +245,7 @@ Boceto de la fábrica abandonada
 
 
 
-Nota para GitHub Wiki: las tres imágenes anteriores deben subirse al repositorio de la Wiki dentro de una carpeta images/ con esos nombres, o reemplazar las rutas por las rutas reales de los archivos. Un enlace a un álbum de Imgur (https://imgur.com/a/13hzudt) no es una URL directa de imagen y GitHub no lo renderiza mediante ![asd](https://imgur.com/wMT3K1r).
+Nota para GitHub Wiki: las tres imágenes anteriores deben subirse al repositorio de la Wiki dentro de una carpeta images/ con esos nombres, o reemplazar las rutas por las rutas reales de los archivos. Un enlace a un álbum de Imgur (https://imgur.com/a/13hzudt) no es una URL directa de imagen y GitHub no lo renderiza mediante ![asd](https://imgur.com/wMT3K1r.png).
 
 # 3 APORTES
 
