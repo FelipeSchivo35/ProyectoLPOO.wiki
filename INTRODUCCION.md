@@ -21,7 +21,7 @@
 
 
 
-> INTRODUCCIÓN
+# INTRODUCCIÓN
 
 * El juego es un plataformas 2D ambientado en una fábrica automatizada abandonada. El jugador controla a EY-K, un pequeño robot de mantenimiento que debe atravesar distintos sectores de la instalación para llegar al núcleo central y restaurar el sistema principal. Durante el recorrido deberá superar obstáculos, evitar robots defectuosos y completar diversos desafíos. La experiencia está inspirada en juegos de plataformas clásicos como Super Mario Bros. y Mega Man con la adición de una mecánica de batería, a medida que avanzas, se va drenando, lo que te afecta tu velocidad gradualmente hasta que finalmente te quedas sin carga, causando la derrota.
 
@@ -45,9 +45,9 @@
 
 * Conector de base de datos: MariaDB Connector/J
 
-> 1.2 Alcance
+# 1.2 Alcance
 
-> 1.2.1 Alcance mínimo
+# 1.2.1 Alcance mínimo
 
 * Menú principal.
 
@@ -79,7 +79,7 @@
 
 * Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
 
-> 1.2.2 Alcance deseable
+# 1.2.2 Alcance deseable
 
 * Tres niveles con dificultad progresiva.
 
@@ -113,9 +113,9 @@
 
 * Super salto al apretar el espacio, a costo de batería.
 
-> Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
+# Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
 
-> 1.3 Temas a investigar
+# 1.3 Temas a investigar
 
 * Núcleo del Motor y Lenguaje
 
@@ -161,9 +161,9 @@
 
 * Herramientas de organización (GitHub Projects): Investigar cómo crear tableros de tareas para dividir el desarrollo en etapas y realizar un seguimiento diario del progreso.
 
-> 2 DESCRIPCIÓN DE LA PROPUESTA
+# 2 DESCRIPCIÓN DE LA PROPUESTA
 
-> 2.1 Tácticas de trabajo
+# 2.1 Tácticas de trabajo
 
 Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e iterativa. Esto permite asegurar que las mecánicas fundamentales sean estables antes de avanzar hacia la creación de contenido estético o niveles complejos. El progreso del código se gestionará mediante GitHub, permitiendo mantener un control de versiones constante y un respaldo en la nube de cada avance. Además, se utilizará GitHub Projects para el seguimiento de las siguientes etapas de desarrollo:
 
@@ -189,7 +189,7 @@ Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e i
 
 * Etapa 11: Finalización y extras: Implementación del alcance deseado, incluyendo animaciones de Pixel Art, efectos de sonido, niveles adicionales, mecánicas adicionales y el sistema de ranking global.
 
-> 2.2 Game Design (Diseño del juego)
+# 2.2 Game Design (Diseño del juego)
 
 * Concepto: El juego es un side-scroller inspirado en clásicos como Super Mario Bros. y Mega Man. La trama gira en torno a EY-K, un robot que debe restaurar el sistema de una fábrica abandonada.
 
@@ -219,7 +219,7 @@ Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e i
 
 * Personajes: EY-K (protagonista) y robots enemigos (NPC) con rutinas automáticas de patrulla.
 
-> 2.3 Gráficos o bocetos ilustrativos
+# 2.3 Gráficos o bocetos ilustrativos
 
 > Se realizarán bocetos previos de:
 
@@ -247,7 +247,7 @@ Boceto de la fábrica abandonada
 
 Nota para GitHub Wiki: las tres imágenes anteriores deben subirse al repositorio de la Wiki dentro de una carpeta images/ con esos nombres, o reemplazar las rutas por las rutas reales de los archivos. Un enlace a un álbum de Imgur (https://imgur.com/a/13hzudt) no es una URL directa de imagen y GitHub no lo renderiza mediante ![]().
 
-> 3 APORTES
+# 3 APORTES
 
 > En esta sección se enumeran las contribuciones y mejoras innovadoras que diferencian a EY-K de los plataformas clásicos:
 
