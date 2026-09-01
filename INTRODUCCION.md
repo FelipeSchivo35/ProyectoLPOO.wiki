@@ -77,7 +77,7 @@
 
 * Posibilidad de acceder a el puntaje mas alto (High Score).
 
-* Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
+*  Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
 
 # 1.2.2 Alcance deseable
 
@@ -113,7 +113,7 @@
 
 * Super salto al apretar el espacio, a costo de batería.
 
-# Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
+*  Tecnologías utilizadas: Java 21.0.6, LibGDX 1.13.5, MariaDB y MariaDB Connector/J.
 
 # 1.3 Temas a investigar
 
