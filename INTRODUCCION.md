@@ -238,10 +238,12 @@ Boceto del protagonista EY-K
 ![prota](https://imgur.com/56xIoeC.png)
 
 Boceto de robots enemigos
+
 ![enemigo](https://imgur.com/Rg44nni.png)
 
 
 Boceto de la fábrica abandonada
+
 ![fabrica_abandonada](https://imgur.com/wMT3K1r.png)
 
 
