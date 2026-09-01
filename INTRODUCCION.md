@@ -235,17 +235,17 @@ Para el desarrollo de EY-K, se aplicará una metodología de trabajo modular e i
 
 Boceto del protagonista EY-K
 
-
+![prota](https://imgur.com/56xIoeC.png)
 
 Boceto de robots enemigos
-
+![enemigo](https://imgur.com/Rg44nni.png)
 
 
 Boceto de la fábrica abandonada
+![fabrica_abandonada](https://imgur.com/wMT3K1r.png)
 
 
 
-Nota para GitHub Wiki: las tres imágenes anteriores deben subirse al repositorio de la Wiki dentro de una carpeta images/ con esos nombres, o reemplazar las rutas por las rutas reales de los archivos. Un enlace a un álbum de Imgur (https://imgur.com/a/13hzudt) no es una URL directa de imagen y GitHub no lo renderiza mediante ![asd](https://imgur.com/wMT3K1r.png).
 
 # 3 APORTES
 
